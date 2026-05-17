@@ -1,0 +1,4 @@
+Model,Accuracy,Macro F1
+Naive Bayes (BoW),1.0,1.0
+Logistic Regression (TF-IDF),1.0,1.0
+LSTM (Embedding),1.0,1.0
